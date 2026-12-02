@@ -403,14 +403,14 @@ This is an ever expanding list - we'll keep on adding open source templates!
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/oelamazonas/email-agent">
-        <img src="https://img.shields.io/badge/email--agent-1f2937?style=for-the-badge&logo=github" alt="email-agent" />
+      <a href="https://github.com/oelamazonas/DroidDeck-Mali">
+        <img src="https://img.shields.io/badge/DroidDeck--Mali-1f2937?style=for-the-badge&logo=github" alt="DroidDeck-Mali" />
       </a>
     </td>
     <td align="center">
-      <img src="https://img.shields.io/github/stars/oelamazonas/email-agent?style=social" alt="Stars" />
+      <img src="https://img.shields.io/github/stars/oelamazonas/DroidDeck-Mali?style=social" alt="Stars" />
     </td>
-    <td>📧 Streamline your inbox with Email Agent AI; it automatically sorts, classifies, and archives emails across multiple accounts for effortless management.</td>
+    <td>Enable Steam Big Picture and Windows game rendering on Mali-based Redmi K Pad tablets via a DroidDeck fork with Vulkan bridge and Xvfb fixes.</td>
     <td>
       -
     </td>
