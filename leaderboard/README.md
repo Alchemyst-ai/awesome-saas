@@ -9,8 +9,8 @@ Recognition for our amazing community of **17** contributors! 🏆
 | 🥈 2 | [soumyacodes007](https://github.com/soumyacodes007) | [soumyacodes007/AlcheAnimyst](https://github.com/soumyacodes007/AlcheAnimyst) (⭐22) | 22 |
 | 🥉 3 | [saksham-1304](https://github.com/saksham-1304) | [saksham-1304/AskMyPDF](https://github.com/saksham-1304/AskMyPDF) (⭐8) | 8 |
 | 🌟 4 | [srivathsav999](https://github.com/srivathsav999) | [srivathsav999/email-agent](https://github.com/srivathsav999/email-agent) (⭐6), [srivathsav999/crm-agent](https://github.com/srivathsav999/crm-agent) (⭐1) | 7 |
-| 🌟 5 | [Ayash-Bera](https://github.com/Ayash-Bera) | [Ayash-Bera/socrates](https://github.com/Ayash-Bera/socrates) (⭐6) | 6 |
-| 🌟 6 | [haroon0x](https://github.com/haroon0x) | [haroon0x/CrawlWise](https://github.com/haroon0x/CrawlWise) (⭐4), [haroon0x/PromoAgent](https://github.com/haroon0x/PromoAgent) (⭐2), [haroon0x/CliAgent](https://github.com/haroon0x/CliAgent) (⭐0) | 6 |
+| 🌟 5 | [haroon0x](https://github.com/haroon0x) | [haroon0x/CrawlWise](https://github.com/haroon0x/CrawlWise) (⭐5), [haroon0x/PromoAgent](https://github.com/haroon0x/PromoAgent) (⭐2), [haroon0x/CliAgent](https://github.com/haroon0x/CliAgent) (⭐0) | 7 |
+| 🌟 6 | [Ayash-Bera](https://github.com/Ayash-Bera) | [Ayash-Bera/socrates](https://github.com/Ayash-Bera/socrates) (⭐6) | 6 |
 | 🌟 7 | [itsshresth](https://github.com/itsshresth) | [itsshresth/brainrot](https://github.com/itsshresth/brainrot) (⭐3), [itsshresth/dmdom](https://github.com/itsshresth/dmdom) (⭐2) | 5 |
 | 🌟 8 | [asengupta07](https://github.com/asengupta07) | [asengupta07/MASHire](https://github.com/asengupta07/MASHire) (⭐4) | 4 |
 | 🌟 9 | [oelamazonas](https://github.com/oelamazonas) | [oelamazonas/DroidDeck-Mali](https://github.com/oelamazonas/DroidDeck-Mali) (⭐4) | 4 |
