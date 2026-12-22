@@ -41,6 +41,7 @@
 <br />
 
 ## 🔗 API Documentation
+- [Image to Excel — Image to Text](https://imagetoexcel.io/image-to-text) - Free AI Image to Text & table OCR tool for extracting clean text and structured spreadsheets from screenshots and scanned documents.
 
 <div align="center">
   <table>
