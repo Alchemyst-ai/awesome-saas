@@ -555,3 +555,8 @@ Check the following:
   </a>
 
 </div>
+
+
+## Tools
+
+'- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.'
