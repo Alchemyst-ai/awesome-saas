@@ -82,11 +82,17 @@ const createLeaderboardString = (contributorStats) => {
  */
 const generateLeaderboard = async () => {
   try {
-    const response = await fetch(
-      "https://api.github.com/search/repositories?q=topic:alchemyst-awesome-saas"
-    );
-    const data = await response.json();
-    const repos = data.items || [];
+    const repos = [];
+    let nextPage = "https://api.github.com/search/repositories?q=topic:alchemyst-awesome-saas";
+    while (nextPage) {
+      const response = await fetch(nextPage);
+      if (!response.ok) {
+        throw new Error(`GitHub repository search returned HTTP ${response.status}`);
+      }
+      const { items } = await response.json();
+      repos.push(...items);
+      nextPage = response.headers.get("link")?.match(/<([^>]+)>; rel="next"/)?.[1];
+    }
 
     const contributorStats = processContributorStats(repos);
     const leaderboardString = createLeaderboardString(contributorStats);
@@ -94,7 +100,7 @@ const generateLeaderboard = async () => {
     console.log(leaderboardString);
   } catch (error) {
     console.error("Error generating leaderboard:", error);
-    return "An error occurred while generating the leaderboard. Please try again later.";
+    process.exitCode = 1;
   }
 };
 
